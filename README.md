@@ -13,4 +13,4 @@ A little text file if you want a welcoming dragon when you open your terminal.
 cat(/path/to/dragon.txt)
 ```
 
-- Then save, leave your text editor, leave your terminal and reload another instance of it : you should have your welcoming dragon !
+- Then save (on nano :  Ctrl+O, Enter, Ctrl+X), leave your text editor, leave your terminal and reload another instance of it : you should have your welcoming dragon !
