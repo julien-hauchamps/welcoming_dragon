@@ -13,7 +13,7 @@ A little text file if you want a welcoming dragon when you open your terminal.
 cat /path/to/welcoming_dragon.txt
 ```
 
-- Then save (on nano :  Ctrl+O, Enter, Ctrl+X), leave your text editor, leave your terminal and reload another instance of it : you should have your welcoming dragon !
+- Then save (on nano :  Ctrl+O, Enter), leave your text editor (on nano : Ctrl+X), leave your terminal and reload another instance of it : you should have your welcoming dragon !
 
 ## Sources
 
